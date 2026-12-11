@@ -7,7 +7,7 @@
   <a href="mailto:contact@kouzia.com"><img src="./assets/kouzia/btn-mail.svg" height="44" alt="contact@kouzia.com" /></a>
 </p>
 
-Hi, I'm Alexandre. From Huelgoat, in the heart of Brittany's Monts d'Arrée, I build **websites** and **custom software** for local non-profits, public bodies and businesses.
+Hi, I'm Alexandre, I build **websites** and **custom software** for local non-profits, public bodies and businesses.
 
 What drives me: simple, fast and accessible tools, built without relying on Big Tech whenever possible.
 
